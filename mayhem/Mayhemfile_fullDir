@@ -1,0 +1,6 @@
+project: savantenvs/psychec
+target: fulldir
+
+cmds:
+  - cmd: /mayhem/fuzz_fullDir
+    libfuzzer: true

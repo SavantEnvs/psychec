@@ -1,0 +1,10 @@
+project: savantenvs/psychec
+target: cnip_syntax
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cnip_syntax/testsuite
+
+cmds:
+  - cmd: /mayhem/cnip -pp none -fsyntax-only -dump-ast @@
+    filepath: input.c
+    timeout: 10
